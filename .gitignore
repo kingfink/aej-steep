@@ -4,6 +4,7 @@
 !.env.example
 .envrc
 .venv/
+.cache/
 __pycache__/
 *.key
 *.pem
