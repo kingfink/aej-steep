@@ -1,0 +1,11 @@
+{
+  "env": {
+    "PIP_CACHE_DIR": ".cache/pip",
+    "PIP_INDEX_URL": "https://pypi.org/simple"
+  },
+  "sandbox": {
+    "network": {
+      "allowedDomains": ["pypi.org", "files.pythonhosted.org", "api.steep.app"]
+    }
+  }
+}
